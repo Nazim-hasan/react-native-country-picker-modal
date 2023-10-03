@@ -37,8 +37,8 @@ examples/ios/swiper.xcodeproj/xcuserdata
 .idea/
 
 # VSCode
-.vscode
 jsconfig.json
 .expo/
 lib/
 web-build/
+config.bat
